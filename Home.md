@@ -1,1 +1,1 @@
-Welcome to the dev-macos wiki!
+Welcome to the qt-macos-wiki!
